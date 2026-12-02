@@ -89,95 +89,42 @@ def get_global_costco_prices():
 
 
 def get_individual_n1_prices():
-    # Note, page containing price data is: https://www.n1.is/thjonusta/eldsneyti/daeluverd/
-    # additionally check out POST https://www.n1.is/umbraco/api/fuel/getfuelprices
-    # see webdrivers.py for further info
-    res_data = webdrivers.run_n1_browser_instance()
-    def read_current_n1_prices():
-        current_price_data_file = os.path.abspath(os.path.join(
-            os.path.dirname(os.path.realpath(__file__)), '../vaktin/gas.min.json'
-        ))
-        current_price_data = utils.load_json(current_price_data_file)
-        prices = {}
-        for station in current_price_data['stations']:
-            if not station['key'].startswith('n1_'):
-                continue
-            prices[station['key']] = {
-                'bensin95': station['bensin95'],
-                'diesel': station['diesel'],
-                'bensin95_discount': station['bensin95_discount'],
-                'diesel_discount': station['diesel_discount']
-            }
-        return prices
-    if res_data['error'] is not None:
-        logman.warning('Selenium Webdriver N1 failure, using current price data as fallback.')
-        logman.warning(res_data['error'])
-        return read_current_n1_prices()
-    names_ignore_words = [
-        'Þjónustustöð/Verslun',
-        'Þjónustustöð',
-        'Sjálfsafgreiðslustöð',
-        'Sjálfsafgreiðsla',
-    ]
+    url = 'https://backend.n1.is/api/fuelling/stations/public/'
+    res = requests.get(url, headers=utils.headers(mask_off=True))
+    res.raise_for_status()
+    data = res.json()
     prices = {}
-    # parse data from html
-    root = lxml.etree.fromstring(res_data['html'], lxml.etree.HTMLParser())
-    el_capital_area = root.xpath("//h3[text()='Höfuðborgarsvæðið']")[0]
-    el_districts_listing = el_capital_area.getparent().getparent().getparent()
-    for el_district in el_districts_listing:
-        el_stations_listing = el_district[1]
-        for el_station in el_stations_listing:
-            # name tends to sometimes be a bit dirty, so we attempt to clean it up
-            name = el_station.find('.//h4').text
-            for word in names_ignore_words:
-                name = name.replace(word, '')
-            name = name.replace('-', ' ')
-            name = ' '.join(name.split())
-            # </get-name>
-            if name == 'Flugvellir 27':
-                continue
-            if name == 'Þorlákshöfn' and len(el_station.xpath(".//span[text()='Bensín']")) == 0:
-                # note 2025-10-13: diesel pump only, skipping it for now
-                continue
-            key = globs.N1_LOCATION_RELATION[name]
-            el_bensin_label = el_station.xpath(".//span[text()='Bensín']")[0]
-            bensin95_txt = el_bensin_label.getparent()[1].text
-            bensin95 = float(bensin95_txt.replace(',', '.'))
-            # <zero-bensin-price-fallback>
-            if bensin95 == 0:
-                if current_n1_prices is None:
-                    logman.warning('Loading current N1 price because of zero price!')
-                    current_n1_prices = read_current_n1_prices()
-                logman.warning(f'Zero bensin price for N1 station "{key}", fallback to current price.')
-                bensin95 = current_n1_prices[key]['bensin95']
-            # </zero-bensin-price-fallback>
-            el_diesel_label = el_station.xpath(".//span[text()='Dísel']")[0]
-            diesel_txt = el_diesel_label.getparent()[1].text
-            diesel = float(diesel_txt.replace(',', '.'))
-            # <zero-diesel-price-fallback>
-            if diesel == 0:
-                if current_n1_prices is None:
-                    logman.warning('Loading current N1 price because of zero price!')
-                    current_n1_prices = read_current_n1_prices()
-                logman.warning(f'Zero diesel price for N1 station "{key}", fallback to current price.')
-                diesel = current_n1_prices[key]['diesel']
-            # </zero-diesel-price-fallback>
-            if key in globs.N1_DISCOUNTLESS_STATIONS:
-                bensin95_discount = None
-                diesel_discount = None
-            else:
-                bensin95_discount = round((bensin95 - globs.N1_MINIMUM_DISCOUNT), 1)
-                diesel_discount = round((diesel - globs.N1_MINIMUM_DISCOUNT), 1)
-            prices[key] = {
-                'bensin95': bensin95,
-                'diesel': diesel,
-                'bensin95_discount': bensin95_discount,
-                'diesel_discount': diesel_discount
-            }
-    if len(prices.keys()) == 0:
-        logman.warning(
-            'Failed reading N1 price data from HTML, using current price data as fallback.')
-        return read_current_n1_prices()
+    for entry in data:
+        n1_station_id = str(entry['stationId'])
+        name = entry['stationName'].strip()
+        if n1_station_id in ('4846', '246', ):
+            # 4846, N1 Hvammstangi Eldsneytisdæla, diesel pump only, skip for now
+            # 246, N1 Klettagörðum, diesel pump only, skip for now
+            continue
+        key = globs.N1_LOCATION_RELATION[n1_station_id]
+        bensin = None
+        diesel = None
+        for price in entry['prices']:
+            if price['productId'] == '12':  # Bensín ET
+                bensin = price['selfService']
+            elif price['productId'] == '35':  # Dísel
+                diesel = price['selfService']
+        if bensin is None:
+            raise Exception('no bensin price for N1 station "%s" (%s)' % (name, n1_station_id, ))
+        if diesel is None:
+            raise Exception('no diesel price for N1 station "%s" (%s)' % (name, n1_station_id, ))
+        if 'isLowCost' in entry and entry['isLowCost'] is True:
+            bensin_discount = None
+            diesel_discount = None
+        else:
+            bensin_discount = round((bensin - globs.N1_MINIMUM_DISCOUNT), 1)
+            diesel_discount = round((diesel - globs.N1_MINIMUM_DISCOUNT), 1)
+        prices[key] = {
+            'bensin95': bensin,
+            'diesel': diesel,
+            'bensin95_discount': bensin_discount,
+            'diesel_discount': diesel_discount
+        }
     return prices
 
 

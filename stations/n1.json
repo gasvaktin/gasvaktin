@@ -74,7 +74,7 @@
             "lat": 64.32195016,
             "lon": -22.06546502
         },
-        "name": "Akranes"
+        "name": "Skútan Akranes"
     },
     "n1_013": {
         "geo": {
@@ -116,14 +116,14 @@
             "lat": 65.69082228,
             "lon": -18.10851345
         },
-        "name": "Akureyri Hörgárbraut"
+        "name": "Hörgárbraut Akureyri"
     },
     "n1_019": {
         "geo": {
             "lat": 65.66981387,
             "lon": -18.08064222
         },
-        "name": "Akureyri Leiruvegur"
+        "name": "Leiruvegur Akureyri"
     },
     "n1_020": {
         "geo": {
@@ -172,7 +172,7 @@
             "lat": 63.99667458,
             "lon": -22.54890236
         },
-        "name": "Reykjanesbær"
+        "name": "Hafnargata Reykjanesbær"
     },
     "n1_027": {
         "geo": {
@@ -299,13 +299,6 @@
             "lon": -18.18165695
         },
         "name": "Grenivík"
-    },
-    "n1_045": {
-        "geo": {
-            "lat": 65.64176123,
-            "lon": -16.91123128
-        },
-        "name": "Reykjahlíð"
     },
     "n1_046": {
         "geo": {
@@ -494,7 +487,7 @@
             "lat": 65.689793,
             "lon": -18.097404
         },
-        "name": "Akureyri Tryggvabraut"
+        "name": "Tryggvabraut Akureyri"
     },
     "n1_075": {
         "geo": {
@@ -509,13 +502,6 @@
             "lon": -23.16786521
         },
         "name": "Flókalundur"
-    },
-    "n1_078": {
-        "geo": {
-            "lat": 63.971604,
-            "lon": -22.590831
-        },
-        "name": "Vallarheiði"
     },
     "n1_079": {
         "geo": {
@@ -565,5 +551,12 @@
             "lon": -22.052160
         },
         "name": "Elínarvegur"
+    },
+    "n1_088": {
+        "geo": {
+            "lat": 65.927587,
+            "lon": -22.429053
+        },
+        "name": "Reykjarfjörður"
     }
 }

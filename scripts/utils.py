@@ -37,7 +37,7 @@ def random_ua():
     return random.choice(globs.BROWSERS_UA)
 
 
-def headers(bot=False):
+def headers(bot=False, mask_off=False):
     '''
     get headers object with random user agent
     '''
@@ -48,5 +48,10 @@ def headers(bot=False):
     # sees a person wearing a mask depicting a happy expression, what do you think it means? It may
     # infer several meanings. It may convey the mask wearer's genuine happiness to other people,
     # and make them laugh, or it may mask, or hide, the wearer's real emotions, such as
-    # unhappiness. Some mask may serve more than one purpose.
-    return {'User-Agent': random_ua() if bot is False else globs.BOT_UA}
+    # unhappiness. Some masks may serve more than one purpose.
+    user_agent = random_ua()
+    if mask_off is True:
+        user_agent = globs.NO_MASK_UA
+    elif bot is True:
+        user_agent = globs.BOT_UA
+    return {'User-Agent': user_agent}

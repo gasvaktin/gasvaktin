@@ -358,99 +358,90 @@ ATLANTSOLIA_MINIMUM_DISCOUNT = 11.0
 # -----------------------------------------------------------------------------------------------
 N1_MINIMUM_DISCOUNT = 10.0
 N1_LOCATION_RELATION = {
-    'Ártúnshöfði': 'n1_000',
-    'Bíldshöfði': 'n1_001',
-    'Gagnvegur': 'n1_002',
-    'Háholt': 'n1_003',
-    'Bjarkarholt': 'n1_003',
-    'Borgartún': 'n1_004',
-    'Fossvogur': 'n1_005',
-    'Stórihjalli': 'n1_006',
-    'Verslun Stórihjalli': 'n1_006',
-    'Lækjargata': 'n1_007',
-    'Hringbraut': 'n1_008',
-    'Reykjavíkurvegur': 'n1_011',
-    'Akranes': 'n1_012',
-    'Borgarnes': 'n1_013',
-    'Staðarskáli': 'n1_014',
-    'Blönduós': 'n1_015',
-    'Sauðárkrókur': 'n1_016',
-    'Ísafirði': 'n1_017',
-    'Akureyri Hörgárbraut': 'n1_018',
-    'Akureyri Leiruvegur': 'n1_019',
-    'Húsavík': 'n1_020',
-    'Egilsstaðir': 'n1_021',
-    'Höfn': 'n1_022',
-    'Hvolsvöllur': 'n1_023',
-    'Selfoss': 'n1_024',
-    'Hveragerði': 'n1_025',
-    'Reykjanesbær': 'n1_026',
-    'Ásvellir': 'n1_027',
-    'Eskifjörður': 'n1_028',
-    'Reykholt': 'n1_029',
-    'Breiðablik': 'n1_030',
-    'Hellissandur': 'n1_031',
-    'Grundarfjörður': 'n1_032',
-    'Búðardalur': 'n1_033',
-    'Bjarkalundur': 'n1_034',
-    'Reykhólar': 'n1_035',
-    'Patreksfjörður': 'n1_036',
-    'Tálknafjörður': 'n1_037',
-    'Þingeyri': 'n1_038',
-    'Flateyri': 'n1_039',
-    'Norðurfjörður': 'n1_040',
-    'Drangsnes': 'n1_041',
-    'Hólmavík': 'n1_042',
-    'Hofsós': 'n1_043',
-    'Grenivík': 'n1_044',
-    'Reykjahlíð': 'n1_045',
-    'Fosshóll': 'n1_046',
-    'Laugar': 'n1_047',
-    'Kópasker': 'n1_048',
-    'Ásbyrgi': 'n1_049',
-    'Raufarhöfn': 'n1_050',
-    'Þórshöfn': 'n1_051',
-    'Bakkafjörður': 'n1_052',
-    'Dalvík': 'n1_053',
-    'Vopnafjörður': 'n1_054',
-    'Borgarfjörður Eystri': 'n1_055',
-    'Stöðvarfjörður': 'n1_056',
-    'Breiðdalsvík': 'n1_057',
-    'Djúpivogur': 'n1_058',
-    'Nesjar': 'n1_059',
-    'Fagurhólsmýri': 'n1_060',
-    'Kirkjubæjarklaustur': 'n1_061',
-    'Vík': 'n1_062',
-    'Vestmannaeyjar': 'n1_063',
-    'Árnes': 'n1_064',
-    'Flúðir': 'n1_065',
-    'Geysir': 'n1_066',
-    'Brautarhóll': 'n1_067',
-    'Laugarvatn': 'n1_068',
-    'Grindavík': 'n1_069',
-    'Sandgerði': 'n1_070',
-    'Garður': 'n1_071',
-    'Vogar': 'n1_072',
-    'Reyðarfjörður': 'n1_073',
-    'Akureyri Tryggvabraut': 'n1_074',
-    'Ólafsvík': 'n1_075',
-    'Verslun Ólafsvík': 'n1_075',
-    'Flókalundur': 'n1_076',
-    'Ægisíða': 'n1_077',
-    'Knútstöð Keflavíkurflugvelli': 'n1_078',
-    'Vallarheiði': 'n1_078',
-    'Norðlingaholt': 'n1_079',
-    'Víðihlíð': 'n1_080',
-    'Lindir': 'n1_081',
-    'Skógarlind': 'n1_081',
-    'Norðurhella': 'n1_082',
-    'Skútuvogi': 'n1_084',
-    'Skútuvogur': 'n1_084',
-    'Flugvellir': 'n1_085',
-    'Fiskislóð': 'n1_086',
-    'Elínarvegur': 'n1_087',
+    '60': 'n1_000',  # Ártúnshöfða
+    '1154': 'n1_001',  # Bíldshöfða
+    '130': 'n1_002',  # Gagnvegi
+    '70': 'n1_003',  # Háholt Mosfellsbæ
+    '40': 'n1_004',  # Borgartúni
+    '1155': 'n1_005',  # Fossvogi
+    '80': 'n1_006',  # Stórahjalla Kóp.
+    '110': 'n1_007',  # Lækjargötu Hfn.
+    '200': 'n1_008',  # Hringbraut
+    '30': 'n1_011',  # Reykjavíkurvegi Hfn
+    '2220': 'n1_012',  # Akranesi, Skútan
+    '2341': 'n1_013',  # Borgarnesi
+    '4860': 'n1_014',  # Staðarskáli
+    '4931': 'n1_015',  # Blönduósi
+    '5110': 'n1_016',  # Ábæ Sauðárkróki
+    '4120': 'n1_017',  # 4120 # Ísafirði
+    '5740': 'n1_018',  # Veganesti Akureyri
+    '5720': 'n1_019',  # Leiruvegi Akureyri
+    '6120': 'n1_020',  # 6120 Naustagili Húsavík
+    '7170': 'n1_021',  # Egilsstöðum
+    '7741': 'n1_022',  # Vesturbraut Höfn
+    '8210': 'n1_023',  # 8210 Hvolsvelli
+    '8420': 'n1_024',  # Selfossi - Fossnesti
+    '90': 'n1_025',  # Hveragerði
+    '9110': 'n1_026',  # Hafnargötu
+    '220': 'n1_027',  # Ásvöllum
+    '7015': 'n1_028',  # Eskifirði Sjálfsali
+    '2325': 'n1_029',  # Reykholti sjálfsali
+    '515': 'n1_030', # Breiðablik
+    '2415': 'n1_031',  # Hellissandi sjálfsali
+    '2625': 'n1_032',  # Grundarfirði sjálfs.
+    '2915': 'n1_033',  # Búðardal sjálfsali
+    '3110': 'n1_034', # Bjarkarlundi sjálfs.
+    '3145': 'n1_035',  # Reykhólum sjálfsali
+    '3615': 'n1_036',  # Patreksfirði sjálfs.
+    '3625': 'n1_037',  # Tálknafirði sjálfsali
+    '3815': 'n1_038',  # Þingeyri sjálfsali
+    '4025': 'n1_039',  # Flateyri sjálfsali
+    '4215': 'n1_040',  # Norðurfirði sjálfsali
+    '4750': 'n1_041',  # Drangsnesi sjálfsali
+    '4515': 'n1_042',  # Hólmavík sjálfsali
+    '5220': 'n1_043',  # Hofsósi
+    '6015': 'n1_044',  # Grenivík sjálfsali
+    '6145': 'n1_046',  # Fosshóli sjálfsali
+    '6185': 'n1_047',  # Laugum Reykjadal
+    '6215': 'n1_048',  # Kópaskeri
+    '6235': 'n1_049',  # Ásbyrgi sjálfsali
+    '6310': 'n1_050',  # Raufarhöfn
+    '6415': 'n1_051',  # Þórshöfn
+    '6425': 'n1_052',  # Bakkafirði
+    '5620': 'n1_053',  # Dalvík
+    '6615': 'n1_054',  # Vopnafirði
+    '6715': 'n1_055',  # Borgarfirði Eystri
+    '7410': 'n1_056',  # Stöðvarfirði sjálfs.
+    '7425': 'n1_057',  # Breiðdalsvík sjálfs.
+    '7611': 'n1_058',  # Djúpavogi
+    '7735': 'n1_060',  # Fagurhólsmýri sjálfs.
+    '8055': 'n1_061',  # Skaftárskála (Kirkjubæjarkl.)
+    '8035': 'n1_062',  # Víkurskála (Vík í Mýrdal)
+    '8125': 'n1_063',  # Vestmannaeyjum Friðarhöfn
+    '8455': 'n1_064',  # Árnesi sjálfsali
+    '8490': 'n1_065',  # Flúðum sjálfsali
+    '8486': 'n1_066',  # Geysi Haukadal
+    '8415': 'n1_067',  # Brautarhóli sjálfsali
+    '8481': 'n1_068',  # Laugarvatni sjálfs.
+    '8920': 'n1_069',  # Grindavík sjálfsali
+    '8950': 'n1_070',  # 8950 Sandgerði sjálfsali
+    '9145': 'n1_071',  # Garði
+    '9155': 'n1_072',  # Vogum
+    '7145': 'n1_073',  # Reyðarfirði sjálfsali
+    '5710': 'n1_074',  # Tryggvabr. Akureyri
+    '2515': 'n1_075',  # Ólafsvík sjálfsali
+    '3535': 'n1_076',  # Flókalundi sjálfsali
+    '225': 'n1_079',  # Norðlingaholti
+    '4835': 'n1_080',  # Víðihlíð sjálfsali
+    '410': 'n1_081',  # Lindum
+    '230': 'n1_082',  # Norðurhella
+    '8028': 'n1_085',  # Flugvellir 27
+    '308': 'n1_086',  # Fiskislóð
+    '417': 'n1_087',  # Akranes Elínarvegur
+    '4128': 'n1_088',  # Reykjanesi (Reykjarfjörður)
 }
-N1_DISCOUNTLESS_STATIONS = ['n1_011', 'n1_074', 'n1_081', 'n1_082', 'n1_079', 'n1_086']
+# discountless stations are now declared in N1 data endpoint
+# N1_DISCOUNTLESS_STATIONS = ['n1_011', 'n1_074', 'n1_081', 'n1_082', 'n1_079', 'n1_086']
 
 BROWSERS_UA = [
     ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)'
@@ -503,6 +494,7 @@ BROWSERS_UA = [
 ]
 
 BOT_UA = 'Mozilla/5.0 (compatible; Googlebot/2.1;+http://www.google.com/bot.html)'
+NO_MASK_UA = 'gasvaktin'
 
 BAD_AUTOPRICES_CHANGES = [
     {
