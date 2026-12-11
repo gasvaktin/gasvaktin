@@ -30643,6 +30643,18 @@
             "median_diesel_discount": 318.7,
             "stations_count": 46,
             "timestamp": "2026-12-07T13:00"
+        },
+        {
+            "mean_bensin95": 263.6,
+            "mean_bensin95_discount": 259.1,
+            "mean_diesel": 321.6,
+            "mean_diesel_discount": 315.7,
+            "median_bensin95": 270.1,
+            "median_bensin95_discount": 260.1,
+            "median_diesel": 326.7,
+            "median_diesel_discount": 316.7,
+            "stations_count": 46,
+            "timestamp": "2026-12-11T15:00"
         }
     ],
     "ol": [
@@ -36189,6 +36201,18 @@
             "median_diesel_discount": 319.8,
             "stations_count": 19,
             "timestamp": "2026-12-07T13:00"
+        },
+        {
+            "mean_bensin95": 270.4,
+            "mean_bensin95_discount": 260.4,
+            "mean_diesel": 326.9,
+            "mean_diesel_discount": 316.9,
+            "median_bensin95": 271.1,
+            "median_bensin95_discount": 261.1,
+            "median_diesel": 327.8,
+            "median_diesel_discount": 317.8,
+            "stations_count": 19,
+            "timestamp": "2026-12-11T15:00"
         }
     ],
     "or": [
@@ -53195,6 +53219,18 @@
             "median_diesel_discount": 315.7,
             "stations_count": 73,
             "timestamp": "2026-12-11T14:30"
+        },
+        {
+            "mean_bensin95": 265.2,
+            "mean_bensin95_discount": 258.3,
+            "mean_diesel": 323.1,
+            "mean_diesel_discount": 314.8,
+            "median_bensin95": 271.0,
+            "median_bensin95_discount": 259.0,
+            "median_diesel": 327.7,
+            "median_diesel_discount": 315.7,
+            "stations_count": 73,
+            "timestamp": "2026-12-11T15:00"
         }
     ],
     "ox": [
