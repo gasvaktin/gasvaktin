@@ -2068,11 +2068,11 @@
             "name": "Sæbraut"
         },
         {
-            "bensin95": 265.1,
-            "bensin95_discount": 255.1,
+            "bensin95": 264.1,
+            "bensin95_discount": 254.1,
             "company": "Olís",
-            "diesel": 323.9,
-            "diesel_discount": 313.9,
+            "diesel": 322.7,
+            "diesel_discount": 312.7,
             "geo": {
                 "lat": 64.32448,
                 "lon": -22.068174
@@ -2133,11 +2133,11 @@
             "name": "Hrauneyjar"
         },
         {
-            "bensin95": 265.1,
-            "bensin95_discount": 255.1,
+            "bensin95": 264.1,
+            "bensin95_discount": 254.1,
             "company": "Olís",
-            "diesel": 326.8,
-            "diesel_discount": 316.8,
+            "diesel": 325.7,
+            "diesel_discount": 315.7,
             "geo": {
                 "lat": 66.039173,
                 "lon": -17.343145
@@ -2159,11 +2159,11 @@
             "name": "Höfn"
         },
         {
-            "bensin95": 265.1,
-            "bensin95_discount": 255.1,
+            "bensin95": 264.1,
+            "bensin95_discount": 254.1,
             "company": "Olís",
-            "diesel": 326.8,
-            "diesel_discount": 316.8,
+            "diesel": 325.7,
+            "diesel_discount": 315.7,
             "geo": {
                 "lat": 65.147542,
                 "lon": -13.695884
@@ -2172,11 +2172,11 @@
             "name": "Neskaupstaður"
         },
         {
-            "bensin95": 265.1,
-            "bensin95_discount": 255.1,
+            "bensin95": 264.1,
+            "bensin95_discount": 254.1,
             "company": "Olís",
-            "diesel": 326.8,
-            "diesel_discount": 316.8,
+            "diesel": 325.7,
+            "diesel_discount": 315.7,
             "geo": {
                 "lat": 65.034512,
                 "lon": -14.231985
