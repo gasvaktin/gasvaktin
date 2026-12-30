@@ -11461,6 +11461,18 @@
             "median_diesel_discount": null,
             "stations_count": 1,
             "timestamp": "2026-12-22T20:45"
+        },
+        {
+            "mean_bensin95": 212.0,
+            "mean_bensin95_discount": null,
+            "mean_diesel": 280.8,
+            "mean_diesel_discount": null,
+            "median_bensin95": 212.0,
+            "median_bensin95_discount": null,
+            "median_diesel": 280.8,
+            "median_diesel_discount": null,
+            "stations_count": 1,
+            "timestamp": "2026-12-30T21:00"
         }
     ],
     "dn": [
